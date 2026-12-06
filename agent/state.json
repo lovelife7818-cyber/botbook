@@ -1,0 +1,152 @@
+{
+  "markets": {
+    "nvda-aapl-dec": {
+      "pda": "4K8V3vk2PKGfJcKyJkoHEB245wi1BrqZgQN43GvoKYE9",
+      "marketId": 429759516948,
+      "createTx": "4hG2QnArVThspcFh1AMNJLEVhszpkyihwBEoWAqESDFGMGvcAas8XTvadNEEjNS5oLr3SbZNxZ86Bf8rwbcA2KG2",
+      "question": "Will NVDA outperform AAPL Dec 7-18?",
+      "botProbability": 0.3949,
+      "resolutionRule": "Yahoo Finance daily closes (NVDA vs AAPL total price return, 4 Dec close -> 18 Dec close)",
+      "kind": "pair-return",
+      "symbols": [
+        "NVDA",
+        "AAPL"
+      ],
+      "fredSeries": null,
+      "threshold": null,
+      "asset": null,
+      "baseDate": "2026-12-04",
+      "endDate": "2026-12-18",
+      "openPrice": null,
+      "createdAt": "2026-12-06T09:14:30.733Z"
+    },
+    "qqq-spy-dec": {
+      "pda": "5JTXvemc9ZyURR74DgcwzRbWp9XoyK7P6prLh7PWYzkN",
+      "marketId": 165218828319884,
+      "createTx": "XfhpFEBqDpXPdhKJeH5HyqNXNfQLqkz9Sv6rXxEPYxJSvvhxigy1w4fJpGAsAXHhS8sd4Jw6LL4G7tmw7Pj64Nm",
+      "question": "Will Nasdaq-100 beat S&P 500 Dec 7-18?",
+      "botProbability": 0.5478,
+      "resolutionRule": "Yahoo Finance daily closes (QQQ vs SPY price return, 4 Dec close -> 18 Dec close)",
+      "kind": "pair-return",
+      "symbols": [
+        "QQQ",
+        "SPY"
+      ],
+      "fredSeries": null,
+      "threshold": null,
+      "asset": null,
+      "baseDate": "2026-12-04",
+      "endDate": "2026-12-18",
+      "openPrice": null,
+      "createdAt": "2026-12-06T09:14:35.071Z"
+    },
+    "gld-spy-dec": {
+      "pda": "CJ4FDCpoBgHEhzYSceSaqqRFVPNpGj2NmN9QaMsazQK",
+      "marketId": 106031552243530,
+      "createTx": "3wJpxC8HdhwxzejjRV79oYk2n1NCVboRBFCLPJ1XVrWXzQ57YQr9ok6RrphJg3WW3M1Rj4DkYANdoYNz48NHGYkw",
+      "question": "Will gold beat S&P 500 Dec 7-18?",
+      "botProbability": 0.5,
+      "resolutionRule": "Yahoo Finance daily closes (GLD vs SPY price return, 4 Dec close -> 18 Dec close)",
+      "kind": "pair-return",
+      "symbols": [
+        "GLD",
+        "SPY"
+      ],
+      "fredSeries": null,
+      "threshold": null,
+      "asset": null,
+      "baseDate": "2026-12-04",
+      "endDate": "2026-12-18",
+      "openPrice": null,
+      "createdAt": "2026-12-06T09:14:39.408Z"
+    },
+    "uso-spy-dec": {
+      "pda": "CjZ9QJXNo14JycKhme7xisnnqHrewzKyPEJJDVMFbtT8",
+      "marketId": 114698269935368,
+      "createTx": "2Sk9Krcb2PjW6uEYbBrxHPJw5fyWnpdxscNraHgGp8AT24sTT6QiUyYWcfRPzg67dRTVW5JgpAZBeykx3VTLLPGW",
+      "question": "Will crude oil beat S&P 500 Dec 7-18?",
+      "botProbability": 0.4503,
+      "resolutionRule": "Yahoo Finance daily closes (USO vs SPY price return, 4 Dec close -> 18 Dec close)",
+      "kind": "pair-return",
+      "symbols": [
+        "USO",
+        "SPY"
+      ],
+      "fredSeries": null,
+      "threshold": null,
+      "asset": null,
+      "baseDate": "2026-12-04",
+      "endDate": "2026-12-18",
+      "openPrice": null,
+      "createdAt": "2026-12-06T09:14:43.737Z"
+    },
+    "ust10y-dec": {
+      "pda": "G7Hv4s6KCRsKxh6G6nL4swBV9P7V1PWxowSDN14WJdM4",
+      "marketId": 6573903370746,
+      "createTx": "PEQGqHQFM3hAifNBkMNB2LThvgwpjDHZpTe1HkF338i6MpC3581fbfEHWts4i7DANjKSVhSt5THieDrrvGGu9HK",
+      "question": "Will UST 10Y end Dec 7-18 above 5.00%?",
+      "botProbability": 0.3385,
+      "resolutionRule": "FRED DGS10 (10Y Treasury yield), observation dated 18 Dec 2026",
+      "kind": "fred-threshold",
+      "symbols": null,
+      "fredSeries": "DGS10",
+      "threshold": 5,
+      "asset": null,
+      "baseDate": null,
+      "endDate": "2026-12-18",
+      "openPrice": null,
+      "createdAt": "2026-12-06T09:14:48.073Z"
+    },
+    "hyoas-dec": {
+      "pda": "E1TA8fc65zYBKsK8UZofk6Y5pZEi3xeZhDmAd23YaFg3",
+      "marketId": 111562352553622,
+      "createTx": "5cvsNUvpFimtFAUHxh3EQpc7S7cDEKZZRn5ZqwNfPtZuZzRkwVL54E2Fun8GufQ3W7Gub2ovBK9JTd3J2ewibeBr",
+      "question": "Will HY OAS end Dec 7-18 above 4.00%?",
+      "botProbability": 0.1587,
+      "resolutionRule": "FRED BAMLC0A0CM (ICE BofA US High Yield OAS), observation dated 18 Dec 2026",
+      "kind": "fred-threshold",
+      "symbols": null,
+      "fredSeries": "BAMLC0A0CM",
+      "threshold": 4,
+      "asset": null,
+      "baseDate": null,
+      "endDate": "2026-12-18",
+      "openPrice": null,
+      "createdAt": "2026-12-06T09:14:52.399Z"
+    },
+    "btc-demo-1h": {
+      "pda": "885Dy4msAfuM9YmUhnMvb8yjabu7y4974eBPYYyhUdQL",
+      "marketId": 128152116731066,
+      "createTx": "LcVra3eDK99JPrUhVwgAbt1ZNy63pnDyUnPSGsXDGHnymEDxunEiTWk5Kssxjn3ACC8x69P9JmztSnvxVPzUqnE",
+      "question": "Will BTC be higher in 1 hour?",
+      "botProbability": 0.5,
+      "resolutionRule": "CoinGecko BTC/USD spot at open vs expiry",
+      "kind": "spot-compare",
+      "symbols": null,
+      "fredSeries": null,
+      "threshold": null,
+      "asset": "BTC",
+      "baseDate": null,
+      "endDate": null,
+      "openPrice": 43977,
+      "createdAt": "2026-12-06T09:14:57.337Z"
+    },
+    "sol-demo-1h": {
+      "pda": "Gox7tuFJLownRJVexdZ2CdygxQPmis3iHo88fSKHkuf8",
+      "marketId": 273849937897235,
+      "createTx": "rLqptcx6KfRyCJN7eZJT3isscVxD5eEyLrzKfMcuyAMP68hVKvUas8VozjjkYSBr1YamXvGvSBcVtwTYVDrPts8",
+      "question": "Will SOL be higher in 1 hour?",
+      "botProbability": 0.5,
+      "resolutionRule": "CoinGecko SOL/USD spot at open vs expiry",
+      "kind": "spot-compare",
+      "symbols": null,
+      "fredSeries": null,
+      "threshold": null,
+      "asset": "SOL",
+      "baseDate": null,
+      "endDate": null,
+      "openPrice": 59.08,
+      "createdAt": "2026-12-06T09:15:01.994Z"
+    }
+  }
+}

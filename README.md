@@ -50,7 +50,46 @@ forecast.
 - `quickstart-check/` — the official pm-AMM quickstart, used to verify the
   flow end-to-end during groundwork.
 
+## Live markets (Solana devnet)
+
+All 8 markets were created on-chain on 6 Dec 2026 by
+`agent/create-markets.cjs`; full creation/trade/resolution record in
+[MARKETS.md](MARKETS.md).
+
+Forecast markets (seeded at the bot's Metaculus probabilities, 100 mUSDC
+liquidity each, all end 18 Dec 2026 21:00 UTC):
+
+| Market | Seed | Address |
+|---|---|---|
+| Will NVDA outperform AAPL Dec 7-18? | 39.49% | [`4K8V…KYE9`](https://solscan.io/account/4K8V3vk2PKGfJcKyJkoHEB245wi1BrqZgQN43GvoKYE9?cluster=devnet) |
+| Will Nasdaq-100 beat S&P 500 Dec 7-18? | 54.78% | [`5JTX…YzkN`](https://solscan.io/account/5JTXvemc9ZyURR74DgcwzRbWp9XoyK7P6prLh7PWYzkN?cluster=devnet) |
+| Will gold beat S&P 500 Dec 7-18? | 50.00% | [`CJ4F…azQK`](https://solscan.io/account/CJ4FDCpoBgHEhzYSceSaqqRFVPNpGj2NmN9QaMsazQK?cluster=devnet) |
+| Will crude oil beat S&P 500 Dec 7-18? | 45.03% | [`CjZ9…btT8`](https://solscan.io/account/CjZ9QJXNo14JycKhme7xisnnqHrewzKyPEJJDVMFbtT8?cluster=devnet) |
+| Will UST 10Y end Dec 7-18 above 5.00%? | 33.85% | [`G7Hv…JWdM`](https://solscan.io/account/G7Hv4s6KCRsKxh6G6nL4swBV9P7V1PWxowSDN14WJdM4?cluster=devnet) |
+| Will HY OAS end Dec 7-18 above 4.00%? | 15.87% | [`E1TA…aFg3`](https://solscan.io/account/E1TA8fc65zYBKsK8UZofk6Y5pZEi3xeZhDmAd23YaFg3?cluster=devnet) |
+
+One-hour demo markets (50 mUSDC each, created 6 Dec 2026, expiring 18:15 CST
+the same day; resolution via `agent/resolve.cjs`, evidence logged to
+`agent/resolutions.json`):
+
+| Market | Address |
+|---|---|
+| Will BTC be higher in 1 hour? | [`885D…UdQL`](https://solscan.io/account/885Dy4msAfuM9YmUhnMvb8yjabu7y4974eBPYYyhUdQL?cluster=devnet) |
+| Will SOL be higher in 1 hour? | [`Gox7…KHuf8`](https://solscan.io/account/Gox7tuFJLownRJVexdZ2CdygxQPmis3iHo88fSKHkuf8?cluster=devnet) |
+
 ## Status
+
+Build phase 2 (6 Dec 2026):
+- **Markets live.** The devnet SOL dependency cleared (5 devnet SOL via the
+  official faucet) and all 8 markets above were created and confirmed
+  on-chain.
+- **Trades executed.** The builder wallet traded in three markets
+  (10 mUSDC YES on Nasdaq-100 vs S&P 500; 5 mUSDC YES on the BTC demo;
+  5 mUSDC NO on the SOL demo) — tx signatures in [MARKETS.md](MARKETS.md).
+- **App redeployed** with the live market list (GitHub Pages, verified
+  6 Dec 2026): https://lovelife7818-cyber.github.io/botbook/
+- **Demo cycle closes the same day:** the two 1-hour demo markets resolve
+  via `agent/resolve.cjs` after their 18:15 CST expiry, evidence first.
 
 Build phase 1 (6 Dec 2026):
 - **Agent scripts complete.** `create-markets.cjs` creates the launch set
@@ -65,11 +104,5 @@ Build phase 1 (6 Dec 2026):
   claim-after-resolution. Live at
   https://lovelife7818-cyber.github.io/botbook/ (GitHub Pages; the same
   static build can be mirrored to a Hugging Face Space unchanged).
-- **Open dependency: devnet SOL.** The builder wallet holds 1,000 mUSDC
-  but 0 SOL; market creation needs ~0.05 SOL per market. The pm-AMM
-  faucet's SOL drip is currently dry ("reserve") and the cluster RPC
-  airdrop is closed; routes and checkpoints are in PLAN.md §3/§7. The
-  moment SOL lands, market creation is one command away
-  (`cd agent && node create-markets.cjs`).
 
 Build schedule and kill conditions: PLAN.md §7.

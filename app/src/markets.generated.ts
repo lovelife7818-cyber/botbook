@@ -2,4 +2,53 @@
 // One entry per market the BotBook builder wallet has created on devnet.
 import type { MarketInfo } from "./config";
 
-export const GENERATED_MARKETS: MarketInfo[] = [];
+export const GENERATED_MARKETS: MarketInfo[] = [
+  {
+    "pda": "4K8V3vk2PKGfJcKyJkoHEB245wi1BrqZgQN43GvoKYE9",
+    "question": "Will NVDA outperform AAPL Dec 7-18?",
+    "botProbability": 0.3949,
+    "resolutionRule": "Yahoo Finance daily closes (NVDA vs AAPL total price return, 4 Dec close -> 18 Dec close)"
+  },
+  {
+    "pda": "5JTXvemc9ZyURR74DgcwzRbWp9XoyK7P6prLh7PWYzkN",
+    "question": "Will Nasdaq-100 beat S&P 500 Dec 7-18?",
+    "botProbability": 0.5478,
+    "resolutionRule": "Yahoo Finance daily closes (QQQ vs SPY price return, 4 Dec close -> 18 Dec close)"
+  },
+  {
+    "pda": "CJ4FDCpoBgHEhzYSceSaqqRFVPNpGj2NmN9QaMsazQK",
+    "question": "Will gold beat S&P 500 Dec 7-18?",
+    "botProbability": 0.5,
+    "resolutionRule": "Yahoo Finance daily closes (GLD vs SPY price return, 4 Dec close -> 18 Dec close)"
+  },
+  {
+    "pda": "CjZ9QJXNo14JycKhme7xisnnqHrewzKyPEJJDVMFbtT8",
+    "question": "Will crude oil beat S&P 500 Dec 7-18?",
+    "botProbability": 0.4503,
+    "resolutionRule": "Yahoo Finance daily closes (USO vs SPY price return, 4 Dec close -> 18 Dec close)"
+  },
+  {
+    "pda": "G7Hv4s6KCRsKxh6G6nL4swBV9P7V1PWxowSDN14WJdM4",
+    "question": "Will UST 10Y end Dec 7-18 above 5.00%?",
+    "botProbability": 0.3385,
+    "resolutionRule": "FRED DGS10 (10Y Treasury yield), observation dated 18 Dec 2026"
+  },
+  {
+    "pda": "E1TA8fc65zYBKsK8UZofk6Y5pZEi3xeZhDmAd23YaFg3",
+    "question": "Will HY OAS end Dec 7-18 above 4.00%?",
+    "botProbability": 0.1587,
+    "resolutionRule": "FRED BAMLC0A0CM (ICE BofA US High Yield OAS), observation dated 18 Dec 2026"
+  },
+  {
+    "pda": "885Dy4msAfuM9YmUhnMvb8yjabu7y4974eBPYYyhUdQL",
+    "question": "Will BTC be higher in 1 hour?",
+    "botProbability": 0.5,
+    "resolutionRule": "CoinGecko BTC/USD spot at open vs expiry"
+  },
+  {
+    "pda": "Gox7tuFJLownRJVexdZ2CdygxQPmis3iHo88fSKHkuf8",
+    "question": "Will SOL be higher in 1 hour?",
+    "botProbability": 0.5,
+    "resolutionRule": "CoinGecko SOL/USD spot at open vs expiry"
+  }
+];

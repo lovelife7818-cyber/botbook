@@ -52,5 +52,24 @@ forecast.
 
 ## Status
 
-Groundwork complete (requirements verified, devnet reads + faucet proven,
-scaffold in place). Build schedule and kill conditions: PLAN.md §7.
+Build phase 1 (6 Dec 2026):
+- **Agent scripts complete.** `create-markets.cjs` creates the launch set
+  from `markets.json` (6 markets seeded at SunnyForecaster's submitted
+  Metaculus probabilities — derivations recorded in `markets.json` — plus 2
+  one-hour demo markets); `resolve.cjs` implements all three resolution
+  rules (Yahoo Finance daily closes, FRED series, CoinGecko spot) and
+  writes evidence to `resolutions.json` before resolving; `trade.cjs`
+  executes builder-wallet swaps for demo cycles.
+- **App complete and deployed:** market list + detail, live quotes, bot
+  probability vs market price, one-tap burner-wallet trades, positions and
+  claim-after-resolution. Live at
+  https://lovelife7818-cyber.github.io/botbook/ (GitHub Pages; the same
+  static build can be mirrored to a Hugging Face Space unchanged).
+- **Open dependency: devnet SOL.** The builder wallet holds 1,000 mUSDC
+  but 0 SOL; market creation needs ~0.05 SOL per market. The pm-AMM
+  faucet's SOL drip is currently dry ("reserve") and the cluster RPC
+  airdrop is closed; routes and checkpoints are in PLAN.md §3/§7. The
+  moment SOL lands, market creation is one command away
+  (`cd agent && node create-markets.cjs`).
+
+Build schedule and kill conditions: PLAN.md §7.

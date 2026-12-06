@@ -49,10 +49,26 @@ Executed by `agent/trade.cjs` from the builder wallet, confirmed on-chain:
   and the live bundle contains all 8 market questions — no longer the
   phase-1 empty state.
 
-## Status / pending
+## Demo-market resolution + claims (phase 2, 6 Dec 2026)
+
+Run after both expiries (18:15:30 CST) via `agent/resolve.cjs`; evidence was
+written to `agent/resolutions.json` BEFORE each resolve transaction, per the
+script design. Claims via `agent/claim.cjs` (`client.send.claimWinnings`),
+results in `agent/claims.json`.
+
+| Market | Open spot | Expiry spot (CoinGecko) | Outcome | Resolve tx | Claim tx |
+|---|---|---|---|---|---|
+| btc-demo-1h | BTC $43,977 | $44,717 | **YES** | `54rnhPcWynaY4sXuBJs1SYuAGpVXLAGmNp5gobNeUMchzSHGTuxp83GYiL1KmNakE6h2nKhB1HJddR9zGTA63kfZ` | `57Uia2PsiWpd4KdX3qg4rkZbAihXWraKRiStefbqLSCoAXwVPDNtAg6mFtuRKpoBG99Zuc4f4Pzbq1EJLipSvoCN` |
+| sol-demo-1h | SOL $59.08 | $59.51 | **YES** | `4DEFDMk2xztqweaBMSd4jD1yRAmh1BNHVFejsJhCfQFpSeSBdxp7VdayrUXv98nddyeMQHKrAM8X1nkoepbMd2oX` | `5UGhMzmtG7J2TUetwq6TAd2a12YwAB4QZWFmQwyjUsASVVbAgFXMa6hQdSXRHRAkGY1BzZ9e81eW3NAHFsMPoMxy` |
+
+Claim outcome: builder mUSDC 1,280.2 → 1,289.705459 (**+9.505459 mUSDC**,
+exactly the winning BTC YES position). The SOL-demo claim tx also confirmed
+but paid 0 — the builder held NO there and YES won, so there was nothing to
+redeem. Full demo cycle (create → trade → resolve → claim) is complete.
+
+## Status
 
 - **Trade: DONE** (see table above).
 - **App redeploy: DONE** (see above).
-- **Resolution: pending.** Neither demo market had expired when this run
-  started. Parent to run `node resolve.cjs` (then claim) after 10:15:01 UTC /
-  18:15:01 CST, 6 Dec 2026.
+- **Resolution + claims: DONE** (see above). The 6 forecast markets remain
+  open until 18 Dec 2026 21:00 UTC and resolve the same way.

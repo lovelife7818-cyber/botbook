@@ -1,0 +1,26 @@
+{
+  "btc-demo-1h": {
+    "pda": "885Dy4msAfuM9YmUhnMvb8yjabu7y4974eBPYYyhUdQL",
+    "outcome": "yes",
+    "evidence": {
+      "source": "CoinGecko spot (api.coingecko.com/api/v3/simple/price)",
+      "asset": "BTC",
+      "openPrice": 43977,
+      "expirySpot": 44717
+    },
+    "decidedAt": "2026-12-06T10:15:34.495Z",
+    "resolveTx": "54rnhPcWynaY4sXuBJs1SYuAGpVXLAGmNp5gobNeUMchzSHGTuxp83GYiL1KmNakE6h2nKhB1HJddR9zGTA63kfZ"
+  },
+  "sol-demo-1h": {
+    "pda": "Gox7tuFJLownRJVexdZ2CdygxQPmis3iHo88fSKHkuf8",
+    "outcome": "yes",
+    "evidence": {
+      "source": "CoinGecko spot (api.coingecko.com/api/v3/simple/price)",
+      "asset": "SOL",
+      "openPrice": 59.08,
+      "expirySpot": 59.51
+    },
+    "decidedAt": "2026-12-06T10:15:37.247Z",
+    "resolveTx": "4DEFDMk2xztqweaBMSd4jD1yRAmh1BNHVFejsJhCfQFpSeSBdxp7VdayrUXv98nddyeMQHKrAM8X1nkoepbMd2oX"
+  }
+}

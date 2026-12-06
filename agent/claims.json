@@ -1,0 +1,14 @@
+{
+  "btc-demo-1h": {
+    "pda": "885Dy4msAfuM9YmUhnMvb8yjabu7y4974eBPYYyhUdQL",
+    "winningSide": "yes",
+    "claimTx": "57Uia2PsiWpd4KdX3qg4rkZbAihXWraKRiStefbqLSCoAXwVPDNtAg6mFtuRKpoBG99Zuc4f4Pzbq1EJLipSvoCN",
+    "claimedAt": "2026-12-06T10:15:47.579Z"
+  },
+  "sol-demo-1h": {
+    "pda": "Gox7tuFJLownRJVexdZ2CdygxQPmis3iHo88fSKHkuf8",
+    "winningSide": "yes",
+    "claimTx": "5UGhMzmtG7J2TUetwq6TAd2a12YwAB4QZWFmQwyjUsASVVbAgFXMa6hQdSXRHRAkGY1BzZ9e81eW3NAHFsMPoMxy",
+    "claimedAt": "2026-12-06T10:15:50.773Z"
+  }
+}

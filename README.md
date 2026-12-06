@@ -68,9 +68,10 @@ liquidity each, all end 18 Dec 2026 21:00 UTC):
 | Will UST 10Y end Dec 7-18 above 5.00%? | 33.85% | [`G7Hv…JWdM`](https://solscan.io/account/G7Hv4s6KCRsKxh6G6nL4swBV9P7V1PWxowSDN14WJdM4?cluster=devnet) |
 | Will HY OAS end Dec 7-18 above 4.00%? | 15.87% | [`E1TA…aFg3`](https://solscan.io/account/E1TA8fc65zYBKsK8UZofk6Y5pZEi3xeZhDmAd23YaFg3?cluster=devnet) |
 
-One-hour demo markets (50 mUSDC each, created 6 Dec 2026, expiring 18:15 CST
-the same day; resolution via `agent/resolve.cjs`, evidence logged to
-`agent/resolutions.json`):
+One-hour demo markets (50 mUSDC each, created 6 Dec 2026, expired 18:15 CST
+the same day; both resolved YES by `agent/resolve.cjs` with evidence in
+`agent/resolutions.json`, winnings claimed — full record in
+[MARKETS.md](MARKETS.md)):
 
 | Market | Address |
 |---|---|
@@ -88,8 +89,11 @@ Build phase 2 (6 Dec 2026):
   5 mUSDC NO on the SOL demo) — tx signatures in [MARKETS.md](MARKETS.md).
 - **App redeployed** with the live market list (GitHub Pages, verified
   6 Dec 2026): https://lovelife7818-cyber.github.io/botbook/
-- **Demo cycle closes the same day:** the two 1-hour demo markets resolve
-  via `agent/resolve.cjs` after their 18:15 CST expiry, evidence first.
+- **Demo cycle closed the same day:** both 1-hour demo markets resolved
+  YES after their 18:15 CST expiry (BTC $43,977 → $44,717; SOL $59.08 →
+  $59.51, CoinGecko spot, evidence in `agent/resolutions.json`) and the
+  builder claimed +9.505459 mUSDC on the winning BTC position — the full
+  create → trade → resolve → claim loop has run end-to-end on devnet.
 
 Build phase 1 (6 Dec 2026):
 - **Agent scripts complete.** `create-markets.cjs` creates the launch set

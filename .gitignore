@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.wallet/
+agent/builder-wallet.json
+quickstart-check/devnet-wallet.json
+*.log
